@@ -33,6 +33,8 @@
 
 <div align="justify">
 
+**Sahada çalışan bilgisayarlı görü, OCR ve NLP, derin öğrenme ve full stack çözümleri geliştiriyorum.**
+
 Görüntü işleme, doğal dil işleme ve derin öğrenme alanlarında uzmanlaşmış bir **Yapay Zekâ ve Bilgisayar Mühendisiyim**. Projelerin fikir aşamasından son kullanıcıya ulaştığı ana kadar olan ürün yaşam döngüsünde **ekip lideri** olarak sorumluluk alıyor, bizzat geliştirme süreçlerinde aktif rol oynuyorum.
 
 Bursa Teknik Üniversitesi'nde yüksek lisans eğitimime devam etmekte olup, eş zamanlı olarak **Birsav Bilişim**'de çalışmalarımı sürdürüyorum. Burada **ekip lideriyim**; hem yapay zekâ tarafında hem de özel sektör tarafında liderlik üstlendiğim projelerim mevcut. Projelerin planlaması, iş bölümü, teknik kararları, müşteri sunumları ve yapay zekâ süreçlerini bizzat yürütüyorum.
@@ -67,6 +69,9 @@ Kamu ve özel sektör müşterileri için yazılım geliştirme süreçlerinde a
 
 | | |
 |---|---|
+| 🏛️ **Belediye dijital hizmetler lansmanı** | Biryerden akıllı belediyecilik platformu üzerinde geliştirilen belediye dijital hizmetlerinin ve tek mobil uygulamanın kamuya tanıtıldığı lansman (Gürsu Belediyesi, "Gelenek ve Gelecek Gürsu'da Buluşuyor"). Web ve mobil katmanları geliştiren ekipte yer aldım. |
+| 🗂️ **Belediye ERP modülleri** | Biryerden'de Yazı İşleri, Meclis, Encümen, Arşiv, Hukuk ve Özel Kalem; mevzuat ve önceki sistemle madde madde işlev eşitliği. |
+| 📚 **Akıllı kütüphane** | Kamera görüntüsünden masa doluluğunu (dolu · ara · boş) gerçek zamanlı çıkaran görüntü işleme hattı ve buna bağlı e-kütüphane ekranları. |
 | 🏟️ **Belediye spor ve tesis sistemleri** | Kamu spor tesislerinin üyelik, rezervasyon ve günlük işleyiş süreçlerini yöneten sistemler geliştiriyorum. |
 | 👥 **Özel sektör İK sistemleri** | Şirketlerin insan kaynakları ekipleri için personel kayıtları, iç süreçler ve raporlama modülleri geliştiriyorum. |
 | 🏭 **BirStok — depo ve envanter yönetimi** | Endüstriyel plaka ve ürün takip süreçlerini dijitalleştiren gerçek zamanlı envanter ve depo takip platformu. Tüm depo süreçleri dijital ortamda anlık yönetiliyor. |
@@ -132,6 +137,32 @@ Abdomen görüntülerinden altı farklı hastalığı ve sağlıklı durumu otom
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top" align="justify">
+
+### 🇪🇺 Erasmus+ AI-UP
+**Eğitim kursu** — Fonyód, Macaristan · 2026
+
+6 ülkeden 24 katılımcıyla İngilizce yürütülen, eğitimde yapay zekâ kullanımı üzerine uygulamalı atölyeler: prompt tasarımı, üretken YZ araçları, etik, önyargı ve veri koruma. Youthpass sertifikalı.
+
+</td>
+<td width="33%" valign="top" align="justify">
+
+### 🌱 W-energy
+**Girişimcilik ve mentorluk** — Koç · Aygaz · Yönderle
+
+40 saatlik W-energy for Innovation ileri seviye girişimcilik programını tamamladım (2023); ardından W-energy for Future'da teknolojideki genç kadınlara mentor oldum (2025).
+
+</td>
+<td width="33%" valign="top" align="justify">
+
+### 🌐 Portfolyo
+**Fotoğraflar ve ayrıntılar**
+
+Yarışmalar, lansman, sertifikalar ve projelerin fotoğraflı anlatımı [portfolyomda](https://aysenuryldz.github.io/portfolio/).
+
+</td>
+</tr>
 </table>
 
 ---
@@ -191,7 +222,7 @@ Abdomen görüntülerinden altı farklı hastalığı ve sağlıklı durumu otom
 <td width="50%" valign="top">
 
 #### 🤟 [CNN ile İşaret Dili Tanıma](https://github.com/AysenurYldz/CNN-ile-isaret-dili-tanima)
-Videodan işaret dilini okuyup metne çeviren tanıma sistemi. TÜBİTAK 2209-A araştırmamın uygulama tarafı.
+36 sınıflı Amerikan İşaret Dili veri setinde (2.515 görüntü) CNN ile özellik çıkarımı ve sınıflandırma. TÜBİTAK 2209-A destekli bitirme projemin uygulama tarafı.
 
 `Python` `TensorFlow` `CNN` `LSTM` `OpenCV`
 
@@ -199,7 +230,7 @@ Videodan işaret dilini okuyup metne çeviren tanıma sistemi. TÜBİTAK 2209-A 
 <td width="50%" valign="top">
 
 #### 🩻 [Meme Kanseri Sınıflandırma](https://github.com/AysenurYldz/Meme-Kanseri-Siniflandirma)
-CNN, EfficientNet-B7, ResNet-50 ve VGG-19 mimarilerini aynı tıbbi görüntü veri seti üzerinde karşılaştırdım.
+Tıbbi görüntüler üzerinde CNN, EfficientNet-B7, ResNet-50 ve VGG-19 ile transfer öğrenme karşılaştırması.
 
 `PyTorch` `Transfer Learning` `Tıbbi Görüntüleme`
 
@@ -209,7 +240,7 @@ CNN, EfficientNet-B7, ResNet-50 ve VGG-19 mimarilerini aynı tıbbi görüntü v
 <td width="50%" valign="top">
 
 #### 🚁 [Tarım Dronu — Pekiştirmeli Öğrenme](https://github.com/AysenurYldz/Drone-based-agricultural-field-observation---Reinforcement-Learning)
-Tarla üzerindeki rotasını kendi planlayan, uçarken bitki sağlığını sınıflandıran drone simülasyonu.
+Rota planlayıp uçuş sırasında bitki sağlığını sınıflandıran pekiştirmeli öğrenme ajanı.
 
 `Python` `Pekiştirmeli Öğrenme` `Simülasyon`
 
@@ -217,7 +248,7 @@ Tarla üzerindeki rotasını kendi planlayan, uçarken bitki sağlığını sın
 <td width="50%" valign="top">
 
 #### ⚡ [Triton Inference Server](https://github.com/AysenurYldz/Triton_Inference_Server)
-Eğitilen modelleri üretim uç noktası olarak servisleştirme; not defterinde çalıştırmak yerine uygulamadan çağrılabilir hale getirme.
+Eğitilmiş modelleri ONNX, Triton ve Docker ile uygulamaların çağırabileceği üretim uç noktalarına dönüştürme.
 
 `Triton` `ONNX` `Docker` `MLOps`
 
@@ -227,7 +258,7 @@ Eğitilen modelleri üretim uç noktası olarak servisleştirme; not defterinde 
 <td width="50%" valign="top">
 
 #### 💓 [Kalp Atışı Anormallik Sınıflandırma](https://github.com/AysenurYldz/Kalp-Atislari-Anormalliklerin-Siniflandirilmasi)
-Kalp atışı sinyallerinde anomali tespiti: uzun bir kayıt içindeki düzensiz atışları bulma.
+Uzun sinyal kayıtlarında düzensiz atımları tespit eden sinyal işleme ve sınıflandırma çalışması.
 
 `Python` `Anomali Tespiti` `Sinyal İşleme`
 
@@ -235,7 +266,7 @@ Kalp atışı sinyallerinde anomali tespiti: uzun bir kayıt içindeki düzensiz
 <td width="50%" valign="top">
 
 #### 🖼️ [OpenCV ile Görüntü İşleme](https://github.com/AysenurYldz/GoruntuIsleme)
-Filtreleme, dönüşümler, eşikleme, kontur ve kenar analizi — tespit çalışmalarından önce kullandığım ön işleme adımları.
+Filtreleme, dönüşümler, eşikleme, kontur ve kenar analizini kapsayan ön işleme araç seti.
 
 `OpenCV` `Python` `Bilgisayarlı Görü`
 
@@ -253,7 +284,7 @@ Derin RL ajanları ve sıfırdan yazılmış bir [Q-öğrenme taksi ortamı](htt
 <td width="50%" valign="top">
 
 #### 🐇 [RabbitMQ Mesajlaşma](https://github.com/AysenurYldz/RabbitMQ)
-Python ile publisher/consumer mesajlaşma; servislerin birbiriyle asenkron konuşması gerektiğinde kullandığım yapı.
+Servisler arası asenkron iletişim için Python ile publisher/consumer mesajlaşma yapısı.
 
 `RabbitMQ` `Python` `Async`
 
@@ -266,6 +297,24 @@ Python ile publisher/consumer mesajlaşma; servislerin birbiriyle asenkron konu�
 **GitHub dışında, üretimde:** OCR belge analizi boru hatları, vatandaşa yönelik chatbot'lar, anomali tespiti ve takip sistemleri — Birsav Bilişim'deki her projenin yapay zekâ tarafı, özel sektör işlerimiz ve akıllı belediyecilik platformumuz **Biryerden**.
 
 </div>
+
+---
+
+## 📜 Sertifikalar
+
+Önem sırasına göre; doğrulanabilenler veren kurumun doğrulama sayfasına bağlı.
+
+| Sertifika | Veren · Yıl | |
+|---|---|---|
+| **Teknofest — Ulaşımda Yapay Zekâ, Türkiye 3.'sü** | T3 Vakfı ve Sanayi ve Teknoloji Bakanlığı · 2023 | [Doğrula ↗](https://drdogrulama.sanayi.gov.tr/tr/verify/97649648486614) |
+| **Teknofest — Sağlıkta Yapay Zekâ, Finalist** | T3 Vakfı ve Sanayi ve Teknoloji Bakanlığı · 2022 | [Doğrula ↗](https://drdogrulama.sanayi.gov.tr/tr/verify/02857306120391) |
+| **Erasmus+ KA1 — AI-UP eğitim kursu** | Youthpass · Fonyód, Macaristan · 2026 | [Doğrula ↗](https://www.youthpass.eu/en/verify/D5M9-86XG-9FHP-FLLY) |
+| **W-energy for Future — Mentorluk** | LEARNECO ve Aygaz · 2025 | [Doğrula ↗](https://verified.sertifier.com/en/verify/12998584281845/) |
+| **İleri Seviye Girişimci Yetiştirme Programı (40 saat)** | W-energy for Innovation · LEARNECO ve Aygaz · 2023 | [Doğrula ↗](https://verified.sertifier.com/en/verify/77662809419093/) |
+| **Introduction to Machine Learning** | Global AI Hub · 2021 | [Doğrula ↗](https://verified.sertifier.com/en/verify/13500038491239/) |
+| **Introduction to Artificial Intelligence** | Global AI Hub · 2021 | [Doğrula ↗](https://verified.sertifier.com/en/verify/30750275119737/) |
+| **Introduction to Python Programming** | Global AI Hub · 2021 | [Doğrula ↗](https://verified.sertifier.com/en/verify/34799744502460/) |
+| **İngilizce — Orta düzey (B2)** | Justenglish Language & TOEFL Center · 2020 | Basılı belge |
 
 ---
 

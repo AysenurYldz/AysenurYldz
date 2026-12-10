@@ -33,6 +33,8 @@
 
 <div align="justify">
 
+**I build real-world computer vision, OCR & NLP, deep learning and full stack solutions.**
+
 I'm an **AI and Computer Engineer** specialising in image processing, natural language processing and deep learning. I take responsibility as a **team lead** across the whole product lifecycle — from the idea to the moment it reaches the end user — and I stay hands-on in development throughout.
 
 I'm doing my M.Sc. at **Bursa Technical University** while working at **Birsav Bilişim**, where I am a **team lead**. I lead projects on both the AI side and the private-sector side: project planning, task allocation, technical decisions, client presentations and the AI work itself are all mine to run.
@@ -67,6 +69,9 @@ I take an active role in software development for public- and private-sector cli
 
 | | |
 |---|---|
+| 🏛️ **Municipal digital services launch** | Public launch of the municipality's digital services and single mobile application, built on the Biryerden smart-municipality platform (Gürsu Municipality, "Gelenek ve Gelecek Gürsu'da Buluşuyor"). I was part of the team that delivered the web and mobile layers. |
+| 🗂️ **Municipal ERP modules** | Council Affairs, Municipal Council, Executive Committee, Archive, Legal and Private Office on Biryerden, with clause-by-clause parity against the legislation and the previous system. |
+| 📚 **Smart library** | An image-processing pipeline that reads desk occupancy (occupied · away · free) from camera footage in real time, plus the e-library screens built on top of it. |
 | 🏟️ **Municipal sports & facility systems** | Systems that manage membership, booking and day-to-day operations for public sports facilities. |
 | 👥 **HR systems for the private sector** | Personnel records, internal process and reporting modules for company HR teams. |
 | 🏭 **BirStok — warehouse & inventory** | A real-time digital inventory and warehouse platform that digitises industrial plate and product tracking. Every warehouse process is managed live. |
@@ -132,6 +137,32 @@ I was the AI developer on a YOLO-based model that automatically detects six diff
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top" align="justify">
+
+### 🇪🇺 Erasmus+ AI-UP
+**Training course** — Fonyód, Hungary · 2026
+
+Hands-on workshops on the use of AI in education, run in English with 24 participants from six countries: prompt design, generative AI tools, ethics, bias and data protection. Certified with Youthpass.
+
+</td>
+<td width="33%" valign="top" align="justify">
+
+### 🌱 W-energy
+**Entrepreneurship & mentoring** — Koç · Aygaz · Yönderle
+
+Completed the 40-hour W-energy for Innovation advanced entrepreneurship programme (2023), then returned to W-energy for Future as a mentor for young women in technology (2025).
+
+</td>
+<td width="33%" valign="top" align="justify">
+
+### 🌐 Portfolio
+**Photos and details**
+
+Competitions, the launch, certificates and projects with photos are on [my portfolio](https://aysenuryldz.github.io/portfolio/).
+
+</td>
+</tr>
 </table>
 
 ---
@@ -191,7 +222,7 @@ I was the AI developer on a YOLO-based model that automatically detects six diff
 <td width="50%" valign="top">
 
 #### 🤟 [Sign Language Recognition — CNN](https://github.com/AysenurYldz/CNN-ile-isaret-dili-tanima)
-Sign language recognition from video, turning gestures into text. This is the applied part of my TÜBİTAK 2209-A research.
+CNN-based feature extraction and classification on a 36-class American Sign Language dataset (2,515 images); the applied side of my TÜBİTAK 2209-A graduation project.
 
 `Python` `TensorFlow` `CNN` `LSTM` `OpenCV`
 
@@ -199,7 +230,7 @@ Sign language recognition from video, turning gestures into text. This is the ap
 <td width="50%" valign="top">
 
 #### 🩻 [Breast Cancer Classification](https://github.com/AysenurYldz/Meme-Kanseri-Siniflandirma)
-I compared CNN, EfficientNet-B7, ResNet-50 and VGG-19 on the same medical imaging dataset to see how the architectures differ.
+A transfer learning comparison of CNN, EfficientNet-B7, ResNet-50 and VGG-19 on medical images.
 
 `PyTorch` `Transfer Learning` `Medical Imaging`
 
@@ -209,7 +240,7 @@ I compared CNN, EfficientNet-B7, ResNet-50 and VGG-19 on the same medical imagin
 <td width="50%" valign="top">
 
 #### 🚁 [Agricultural Drone — Reinforcement Learning](https://github.com/AysenurYldz/Drone-based-agricultural-field-observation---Reinforcement-Learning)
-A simulated farming drone that plans its own route over a field and classifies plant health while flying.
+A reinforcement learning agent that plans its route and classifies plant health during flight.
 
 `Python` `Reinforcement Learning` `Simulation`
 
@@ -217,7 +248,7 @@ A simulated farming drone that plans its own route over a field and classifies p
 <td width="50%" valign="top">
 
 #### ⚡ [Triton Inference Server](https://github.com/AysenurYldz/Triton_Inference_Server)
-Serving trained models as production endpoints, so they can be called by an application instead of run in a notebook.
+Turning trained models into production endpoints that applications can call, using ONNX, Triton and Docker.
 
 `Triton` `ONNX` `Docker` `MLOps`
 
@@ -227,7 +258,7 @@ Serving trained models as production endpoints, so they can be called by an appl
 <td width="50%" valign="top">
 
 #### 💓 [Cardiac Arrhythmia Classification](https://github.com/AysenurYldz/Kalp-Atislari-Anormalliklerin-Siniflandirilmasi)
-Anomaly detection on heartbeat signals: finding the irregular beats in a long recording.
+A signal processing and classification study that detects irregular beats in long recordings.
 
 `Python` `Anomaly Detection` `Signal Processing`
 
@@ -235,7 +266,7 @@ Anomaly detection on heartbeat signals: finding the irregular beats in a long re
 <td width="50%" valign="top">
 
 #### 🖼️ [Image Processing with OpenCV](https://github.com/AysenurYldz/GoruntuIsleme)
-Filtering, transforms, thresholding, contour and edge analysis — the preprocessing I use before detection work.
+A preprocessing toolkit covering filtering, transforms, thresholding, contour and edge analysis.
 
 `OpenCV` `Python` `Computer Vision`
 
@@ -253,7 +284,7 @@ Deep RL agents, plus a [Q-learning taxi environment](https://github.com/AysenurY
 <td width="50%" valign="top">
 
 #### 🐇 [RabbitMQ Messaging](https://github.com/AysenurYldz/RabbitMQ)
-Publisher and consumer messaging in Python, the pattern I use when services need to talk to each other asynchronously.
+A publisher/consumer messaging structure in Python for asynchronous communication between services.
 
 `RabbitMQ` `Python` `Async`
 
@@ -266,6 +297,24 @@ Publisher and consumer messaging in Python, the pattern I use when services need
 **Also in production, outside GitHub:** OCR document analysis pipelines, citizen-facing chatbots, and anomaly detection and tracking systems — the AI side of every Birsav Bilişim project, plus our private-sector work and the **Biryerden** smart-municipality platform.
 
 </div>
+
+---
+
+## 📜 Certificates
+
+Ordered by significance; verifiable ones link to the issuer's verification page.
+
+| Certificate | Issuer · Year | |
+|---|---|---|
+| **Teknofest — AI in Transportation, 3rd in Türkiye** | T3 Foundation & Ministry of Industry and Technology · 2023 | [Verify ↗](https://drdogrulama.sanayi.gov.tr/tr/verify/97649648486614) |
+| **Teknofest — AI in Healthcare, Finalist** | T3 Foundation & Ministry of Industry and Technology · 2022 | [Verify ↗](https://drdogrulama.sanayi.gov.tr/tr/verify/02857306120391) |
+| **Erasmus+ KA1 — AI-UP training course** | Youthpass · Fonyód, Hungary · 2026 | [Verify ↗](https://www.youthpass.eu/en/verify/D5M9-86XG-9FHP-FLLY) |
+| **W-energy for Future — Mentoring** | LEARNECO & Aygaz · 2025 | [Verify ↗](https://verified.sertifier.com/en/verify/12998584281845/) |
+| **Advanced Entrepreneurship Programme (40 h)** | W-energy for Innovation · LEARNECO & Aygaz · 2023 | [Verify ↗](https://verified.sertifier.com/en/verify/77662809419093/) |
+| **Introduction to Machine Learning** | Global AI Hub · 2021 | [Verify ↗](https://verified.sertifier.com/en/verify/13500038491239/) |
+| **Introduction to Artificial Intelligence** | Global AI Hub · 2021 | [Verify ↗](https://verified.sertifier.com/en/verify/30750275119737/) |
+| **Introduction to Python Programming** | Global AI Hub · 2021 | [Verify ↗](https://verified.sertifier.com/en/verify/34799744502460/) |
+| **English — Intermediate (B2)** | Justenglish Language & TOEFL Center · 2020 | Printed certificate |
 
 ---
 
